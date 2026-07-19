@@ -1,0 +1,22 @@
+.menu-content {
+  padding: 20px 24px;
+}
+
+.menu-count {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 20px 0 20px;
+}
+
+.menu-empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+  font-size: 15px;
+}
+
+.menu-item-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}

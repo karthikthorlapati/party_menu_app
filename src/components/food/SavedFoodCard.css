@@ -1,0 +1,16 @@
+.remove-button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 10px;
+  background-color: transparent;
+  color: var(--color-danger-text);
+  border: 1px solid var(--color-danger-border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  background-color: rgba(220, 38, 38, 0.08);
+}

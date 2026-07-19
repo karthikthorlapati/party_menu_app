@@ -1,0 +1,51 @@
+.saved-recipes-page {
+  padding-bottom: 60px;
+}
+
+.saved-recipes-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.saved-recipes-top h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  color: var(--color-text-primary);
+}
+
+.saved-recipes-count {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  margin: 0;
+}
+
+.saved-recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.saved-empty-state {
+  text-align: center;
+  padding: 100px 20px;
+  color: var(--color-text-secondary);
+}
+
+.saved-empty-state p {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.browse-link {
+  color: var(--color-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.browse-link:hover {
+  text-decoration: underline;
+}
